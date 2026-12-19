@@ -1,7 +1,10 @@
 title: App Store
 # email: no-reply@appstore.no
 description: >- # this means to ignore newlines until "baseurl:"
-  Look at all the apps! 
+  Finn de mest populære appene i Norge. Se skjermbilder, rating og
+  hva som er nytt, og last ned appene til iPhone og iPad.
+lang: nb
+locale: nb_NO
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://appstore.no" # the base hostname & protocol for your site, e.g. http://example.com
 
