@@ -1,0 +1,29 @@
+# App Store genre (primaryGenreName from the iTunes API) -> Norwegian category page.
+# Used by _scripts/categories.rb and the layouts. Add a line here when a new genre shows up.
+"Book":                    { slug: boker,             name: Bøker }
+"Books":                   { slug: boker,             name: Bøker }
+"Business":                { slug: forretning,        name: Forretning }
+"Developer Tools":         { slug: utviklerverktoy,   name: Utviklerverktøy }
+"Education":               { slug: utdanning,         name: Utdanning }
+"Entertainment":           { slug: underholdning,     name: Underholdning }
+"Finance":                 { slug: okonomi,           name: Økonomi }
+"Food & Drink":            { slug: mat-og-drikke,     name: Mat og drikke }
+"Games":                   { slug: spill,             name: Spill }
+"Graphics & Design":       { slug: grafikk-og-design, name: Grafikk og design }
+"Health & Fitness":        { slug: helse-og-trening,  name: Helse og trening }
+"Kids":                    { slug: barn,              name: Barn }
+"Lifestyle":               { slug: livsstil,          name: Livsstil }
+"Magazines & Newspapers":  { slug: aviser-og-blader,  name: Aviser og blader }
+"Medical":                 { slug: medisin,           name: Medisin }
+"Music":                   { slug: musikk,            name: Musikk }
+"Navigation":              { slug: navigasjon,        name: Navigasjon }
+"News":                    { slug: nyheter,           name: Nyheter }
+"Photo & Video":           { slug: foto-og-video,     name: Foto og video }
+"Productivity":            { slug: produktivitet,     name: Produktivitet }
+"Reference":               { slug: oppslagsverk,      name: Oppslagsverk }
+"Shopping":                { slug: shopping,          name: Shopping }
+"Social Networking":       { slug: sosiale-nettverk,  name: Sosiale nettverk }
+"Sports":                  { slug: sport,             name: Sport }
+"Travel":                  { slug: reise,             name: Reise }
+"Utilities":               { slug: verktoy,           name: Verktøy }
+"Weather":                 { slug: vaer,              name: Vær }

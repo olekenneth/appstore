@@ -36,3 +36,7 @@ exclude:
   - .sass-cache/
   - .jekyll-cache/
 
+
+# Pages shown in the site header (minima).
+header_pages:
+  - kategorier.md
