@@ -17,7 +17,10 @@ jobs:
         with:
           ruby-version: '3.0'
           bundler-cache: true 
-      - run: |
+      - env:
+          LANG: C.UTF-8
+          LC_ALL: C.UTF-8
+        run: |
           ruby -v
           bundle exec ruby _scripts/get-top-list.rb
           bundle exec ruby _scripts/update.rb
