@@ -3,6 +3,7 @@ title: App Store
 description: >- # this means to ignore newlines until "baseurl:"
   Finn de mest populære appene i Norge. Se skjermbilder, rating og
   hva som er nytt, og last ned appene til iPhone og iPad.
+tagline: Populære apper til iPhone og iPad i Norge
 lang: nb
 locale: nb_NO
 baseurl: "" # the subpath of your site, e.g. /blog
