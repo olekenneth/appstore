@@ -47,21 +47,21 @@ layout: default
     </h1>
     <p class="post-meta">
       Versjon <span itemprop="softwareVersion"> {{ app.version }} </span> •
+      {%- if app.userRatingCount and app.userRatingCount > 0 %}
       <span
         itemprop="aggregateRating"
         itemscope
         itemtype="https://schema.org/AggregateRating"
       >
         Rating
-        <b itemprop="ratingValue"
-          >{{ app.averageUserRatingForCurrentVersion | round }}</b
-        >
+        <meta itemprop="ratingValue" content="{{ app.averageUserRating | round: 1 }}" />
+        <meta itemprop="bestRating" content="5" />
+        <b>{{ app.averageUserRating | round: 1 | replace: ".", "," }}</b>
         fra
-        <span itemprop="ratingCount"
-          >{{ app.userRatingCountForCurrentVersion }}</span
-        >
+        <span itemprop="ratingCount">{{ app.userRatingCount }}</span>
         brukere </span
       >•
+      {%- endif %}
       <time
         class="dt-published"
         datetime="{{ page.date | date_to_xmlschema }}"
