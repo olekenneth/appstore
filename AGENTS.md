@@ -10,13 +10,15 @@ enriched with data in `_data/apps/<slug>.json`.
 
 ## How apps are added (automated)
 
-`.github/workflows/jekyll.yml` runs weekly (cron) and on push to `master`:
+`.github/workflows/jekyll.yml` runs daily (cron) and on push to `master`:
 
-1. `_scripts/get-top-list.rb` — fetches the top-30 free apps for Norway and calls
-   `search()` for each.
-2. `_scripts/search.rb` — queries the iTunes Search API and writes one
-   `_apps/<slug>.md` per result (front matter: `slug`, `title`, `store`,
-   `app_id`, `date`, `published`).
+1. `_scripts/get-top-list.rb` — fetches the Norwegian top-100 free and top-50
+   paid lists and calls `lookup(id)` for each app.
+2. `_scripts/search.rb` — `lookup(id)` queries the iTunes Lookup API and writes
+   `_apps/<slug>.md` (front matter: `slug`, `title`, `store`, `app_id`, `date`,
+   `published`). An app that is already stored keeps its slug (matched on
+   `app_id`); new slugs transliterate æ/ø/å to ae/o/a. `search(term, force)` is
+   the free-text variant for manual use (`ruby _scripts/search.rb <term>`).
 3. `_scripts/update.rb` — looks up full data via the iTunes Lookup API and writes
    `_data/apps/<slug>.json`.
 
