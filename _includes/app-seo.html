@@ -1,0 +1,33 @@
+{%- comment -%}
+  SEO tags for app pages, built from _data/apps/<slug>.json (jekyll-seo-tag cannot read site.data).
+{%- endcomment -%}
+{%- assign app = site.data.apps[page.slug] -%}
+{%- if app.price == 0 -%}
+  {%- assign seo_title = page.title | append: " – last ned gratis til iPhone | " | append: site.title -%}
+  {%- assign seo_get = "gratis " -%}
+{%- else -%}
+  {%- assign seo_title = page.title | append: " – last ned til iPhone | " | append: site.title -%}
+  {%- assign seo_get = "" -%}
+{%- endif -%}
+{%- capture seo_desc -%}
+  Last ned {{ page.title }} {{ seo_get }}til iPhone og iPad.
+  {%- if app.artistName %} Fra {{ app.artistName }}.{% endif -%}
+  {%- if app.userRatingCount and app.userRatingCount > 0 %} Rating {{ app.averageUserRating | round: 1 | replace: ".", "," }} av 5 ({{ app.userRatingCount }} vurderinger).{% endif %}
+  {{ app.description }}
+{%- endcapture -%}
+{%- assign seo_desc = seo_desc | strip_html | normalize_whitespace | truncate: 160 -%}
+{%- assign seo_url = page.url | absolute_url -%}
+<title>{{ seo_title | escape }}</title>
+<meta name="description" content="{{ seo_desc | escape }}" />
+<link rel="canonical" href="{{ seo_url }}" />
+<meta property="og:title" content="{{ seo_title | escape }}" />
+<meta property="og:description" content="{{ seo_desc | escape }}" />
+<meta property="og:url" content="{{ seo_url }}" />
+<meta property="og:site_name" content="{{ site.title | escape }}" />
+<meta property="og:locale" content="{{ site.locale }}" />
+<meta property="og:type" content="website" />
+{%- if app.artworkUrl512 %}
+<meta property="og:image" content="{{ app.artworkUrl512 }}" />
+{%- endif %}
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="{{ seo_title | escape }}" />
