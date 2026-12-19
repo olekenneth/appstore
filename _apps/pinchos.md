@@ -4,6 +4,6 @@ slug: pinchos
 title: "Pinchos"
 store: apple
 app_id: 513269512
-date: 2025-07-01T09:12:24Z
+date: 2026-12-14T12:11:55Z
 published: 2012-04-20T18:35:59Z
 ---

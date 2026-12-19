@@ -1,9 +1,9 @@
 ---
 layout: apps
 slug: uber
-title: "Uber"
+title: "Uber: Rides, eats, and more"
 store: apple
 app_id: 368677368
-date: 2021-09-20T16:10:50Z
+date: 2026-12-18T16:05:34Z
 published: 2010-05-21T03:11:23Z
 ---
