@@ -1,0 +1,18 @@
+---
+layout: page
+title: Mest populære apper i Norge
+description: Topplistene for App Store i Norge – de mest populære gratis og betalte appene til iPhone og iPad akkurat nå.
+permalink: /populaere-apper/
+---
+{%- assign top = site.data.toplist -%}
+{%- include app-list-style.html -%}
+<p>
+  De mest lastede ned appene i det norske App Store akkurat nå{% if top.updated %}, oppdatert {{ top.updated | date: "%-d.%-m.%Y" }}{% endif %}.
+  Se også <a href="{{ '/kategorier/' | relative_url }}">apper etter kategori</a>.
+</p>
+
+<h2 id="gratis">Topp gratis apper</h2>
+{% include app-list.html slugs=top.top-free numbered=true %}
+
+<h2 id="betalt">Topp betalte apper</h2>
+{% include app-list.html slugs=top.top-paid numbered=true %}

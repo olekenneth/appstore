@@ -6,6 +6,7 @@ search: exclude
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url><loc>https://appstore.no/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+    <url><loc>https://appstore.no/populaere-apper/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
     <url><loc>https://appstore.no/kategorier/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
 {%- for c in site.data.categories %}
     <url><loc>https://appstore.no/kategori/{{ c[0] }}/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>

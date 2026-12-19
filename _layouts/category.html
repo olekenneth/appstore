@@ -2,12 +2,7 @@
 layout: default
 ---
 {%- assign cat = site.data.categories[page.category] -%}
-<style type="text/css">
-  .app-list { list-style: none; margin: 0; }
-  .app-list li { display: flex; align-items: flex-start; margin-bottom: 18px; }
-  .app-list img { width: 60px; height: 60px; border-radius: 13px; margin-right: 14px; flex-shrink: 0; }
-  .app-list .meta { color: #828282; font-size: 14px; }
-</style>
+{%- include app-list-style.html -%}
 <article class="post">
   <header class="post-header">
     <h1 class="post-title">{{ cat.name }}</h1>
@@ -17,23 +12,7 @@ layout: default
     </p>
   </header>
 
-  <ul class="app-list">
-    {%- for slug in cat.apps -%}
-      {%- assign a = site.data.apps[slug] -%}
-      <li>
-        <img src="{{ a.artworkUrl100 }}" alt="App-ikon for {{ a.trackName | escape }}" loading="lazy" />
-        <div>
-          <a href="{{ '/apps/' | append: slug | append: '.html' | relative_url }}"><b>{{ a.trackName | escape }}</b></a>
-          <div class="meta">
-            {{ a.artistName | escape }}
-            {%- if a.userRatingCount and a.userRatingCount > 0 %} · ★ {{ a.averageUserRating | round: 1 | replace: ".", "," }} ({{ a.userRatingCount }}){% endif %}
-            · {% if a.price == 0 %}Gratis{% else %}{{ a.formattedPrice }}{% endif %}
-          </div>
-          <div>{{ a.description | strip_html | normalize_whitespace | truncate: 140 | escape }}</div>
-        </div>
-      </li>
-    {%- endfor -%}
-  </ul>
+  {% include app-list.html slugs=cat.apps %}
 
   <p><a href="{{ '/kategorier/' | relative_url }}">Alle kategorier</a></p>
 </article>

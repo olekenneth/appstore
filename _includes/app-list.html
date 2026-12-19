@@ -1,0 +1,24 @@
+{%- comment -%}
+  List of apps. include.slugs: array of app slugs; include.limit: optional max; include.numbered: show rank.
+  Slugs without app data are skipped.
+{%- endcomment -%}
+{%- assign limit = include.limit | default: 1000 -%}
+<ol class="app-list{% if include.numbered %} numbered{% endif %}">
+  {%- for slug in include.slugs limit: limit -%}
+    {%- assign a = site.data.apps[slug] -%}
+    {%- if a -%}
+    <li>
+      <img src="{{ a.artworkUrl100 }}" alt="App-ikon for {{ a.trackName | escape }}" loading="lazy" width="60" height="60" />
+      <div>
+        <a href="{{ '/apps/' | append: slug | append: '.html' | relative_url }}"><b>{% if include.numbered %}{{ forloop.index }}. {% endif %}{{ a.trackName | escape }}</b></a>
+        <div class="meta">
+          {{ a.artistName | escape }}
+          {%- if a.userRatingCount and a.userRatingCount > 0 %} · ★ {{ a.averageUserRating | round: 1 | replace: ".", "," }} ({{ a.userRatingCount }}){% endif %}
+          · {% if a.price == 0 %}Gratis{% else %}{{ a.formattedPrice }}{% endif %}
+        </div>
+        <div>{{ a.description | strip_html | normalize_whitespace | truncate: 140 | escape }}</div>
+      </div>
+    </li>
+    {%- endif -%}
+  {%- endfor -%}
+</ol>

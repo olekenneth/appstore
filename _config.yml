@@ -39,4 +39,5 @@ exclude:
 
 # Pages shown in the site header (minima).
 header_pages:
+  - populaere-apper.html
   - kategorier.md
