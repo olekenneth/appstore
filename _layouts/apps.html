@@ -24,6 +24,7 @@ layout: default
   }
 </style>
 {%- assign app = site.data.apps[page.slug] -%}
+{%- assign genre = site.data.genres[app.primaryGenreName] -%}
 <article
   class="post h-entry"
   itemscope
@@ -31,7 +32,7 @@ layout: default
 >
   <header class="post-header">
     <h1 class="post-title p-name">
-      <img src="{{ app.artworkUrl60}}" alt="{{ page.title}}s app icon" />
+      <img src="{{ app.artworkUrl60}}" alt="App-ikon for {{ page.title | escape }}" />
       <span itemprop="name headline">{{ page.title | escape }}</span>
       <button
         id="apple"
@@ -40,12 +41,12 @@ layout: default
         itemtype="http://schema.org/URL"
       >
         <a itemprop="url" href="https://apps.apple.com/no/app/id{{ page.app_id }}"
-          >GET</a
+          >HENT</a
         >
       </button>
     </h1>
     <p class="post-meta">
-      Version <span itemprop="softwareVersion"> {{ app.version }} </span> •
+      Versjon <span itemprop="softwareVersion"> {{ app.version }} </span> •
       <span
         itemprop="aggregateRating"
         itemscope
@@ -55,21 +56,20 @@ layout: default
         <b itemprop="ratingValue"
           >{{ app.averageUserRatingForCurrentVersion | round }}</b
         >
-        by
+        fra
         <span itemprop="ratingCount"
           >{{ app.userRatingCountForCurrentVersion }}</span
         >
-        users </span
+        brukere </span
       >•
       <time
         class="dt-published"
         datetime="{{ page.date | date_to_xmlschema }}"
         itemprop="datePublished"
       >
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y"
-        -%} {{ app.currentVersionReleaseDate | date: date_format }}
+        {%- assign date_format = "%-d.%-m.%Y" -%} {{ app.currentVersionReleaseDate | date: date_format }}
       </time>
-      {%- if app.artistName -%} • by
+      {%- if app.artistName -%} • fra
       <span
         itemprop="author"
         itemprop="creator"
@@ -84,6 +84,15 @@ layout: default
   </header>
 
   <div class="post-content e-content">
+    <p>
+      <b>{{ page.title | escape }}</b> er en app{% if genre %} i kategorien
+      <a href="{{ '/kategori/' | append: genre.slug | append: '/' | relative_url }}">{{ genre.name }}</a>{% endif %}
+      {%- if app.artistName %} fra {{ app.artistName | escape }}{% endif %}.
+      {%- if app.version %} Siste versjon er {{ app.version }}{% if app.currentVersionReleaseDate %}, oppdatert {{ app.currentVersionReleaseDate | date: "%-d.%-m.%Y" }}{% endif %}.{% endif %}
+      {%- if app.userRatingCount and app.userRatingCount > 0 %} Appen har en rating på {{ app.averageUserRating | round: 1 | replace: ".", "," }} av 5, basert på {{ app.userRatingCount }} vurderinger i App Store.{% endif %}
+      {% if app.price == 0 %}{{ page.title | escape }} er gratis å laste ned{% else %}{{ page.title | escape }} koster {{ app.formattedPrice | escape }}{% endif %}
+      {%- if app.minimumOsVersion %} og krever iOS {{ app.minimumOsVersion }} eller nyere{% endif %}.
+    </p>
     <div class="screenshots">
       {% for screenshot in app.screenshotUrls %}
       <img itemprop="image" src="{{ screenshot }}" />
@@ -91,23 +100,22 @@ layout: default
     </div>
 
     <p itemprop="description">{{ app.description | newline_to_br }}</p>
-    <h3>Release notes</h3>
+    <h3>Hva er nytt</h3>
 
     <p itemprop="releasenotes">{{ app.releaseNotes | newline_to_br }}</p>
-    <h3>Categories</h3>
+    <h3>Kategori</h3>
     <p>
-      <span itemprop="applicationCategory">{{ app.primaryGenreName }}</span>
-      &gt;
-      <span itemprop="applicationSubCategory">{{ app.genres[1] }}</span>
+      <span itemprop="applicationCategory">{% if genre %}<a href="{{ '/kategori/' | append: genre.slug | append: '/' | relative_url }}">{{ genre.name }}</a>{% else %}{{ app.primaryGenreName }}{% endif %}</span>
+      {%- if app.genres[1] %} &gt; <span itemprop="applicationSubCategory">{{ app.genres[1] }}</span>{% endif %}
     </p>
 
-    <h3>Minimum OS version</h3>
+    <h3>Krever</h3>
     <p>
       <span itemprop="operatingSystem">iOS</span>
-      <span itemprop="softwareRequirements">{{ app.minimumOsVersion}}</span>
+      <span itemprop="softwareRequirements">{{ app.minimumOsVersion }}</span> eller nyere
     </p>
 
-    <h3>Price</h3>
+    <h3>Pris</h3>
     <div itemprop="offers" itemscope itemtype="https://schema.org/Offer">
       {%- assign price = app.price | default: 0 -%}
       {% if price == 0 %}Gratis{% else %}{{ app.formattedPrice | escape }}{% endif %}
@@ -115,9 +123,9 @@ layout: default
       <meta itemprop="priceCurrency" content="{{ app.currency | default: 'NOK' }}" />
     </div>
     <br />
-    <h3>Download in Apple App Store</h3>
+    <h3>Last ned fra App Store</h3>
     <button id="apple">
-      <a href="https://apps.apple.com/no/app/id{{ page.app_id }}">GET</a>
+      <a href="https://apps.apple.com/no/app/id{{ page.app_id }}">HENT</a>
     </button>
   </div>
 
