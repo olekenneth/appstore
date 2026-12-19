@@ -26,7 +26,8 @@ def slug_for(app)
   return existing_slugs[id] if existing_slugs[id]
 
   slug = slugify(app['trackName'])
-  slug = "#{slug}-#{id}" if slug.empty? || File.exist?(File.join(APPS_DIR, "#{slug}.md"))
+  slug = "app-#{id}" if slug.delete('-').empty?
+  slug = "#{slug}-#{id}" if File.exist?(File.join(APPS_DIR, "#{slug}.md"))
   slug
 end
 
