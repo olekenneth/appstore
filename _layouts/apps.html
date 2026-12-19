@@ -3,15 +3,24 @@ layout: default
 ---
 
 <style type="text/css">
+  /* A list rather than loose images: AdSense Auto ads inserted ads between
+     loose <img> siblings inside the carousel, but not into list items. */
   .screenshots {
-    overflow-x: scroll;
+    list-style: none;
+    margin: 0 0 15px 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
     overflow-y: hidden;
-    white-space: nowrap;
     -webkit-overflow-scrolling: touch;
+  }
+  .screenshots li {
+    flex: 0 0 auto;
   }
   .screenshots img {
     height: 300px;
-    margin-right: 10px;
+    display: block;
   }
   button#apple {
     border-radius: 15px;
@@ -93,11 +102,11 @@ layout: default
       {% if app.price == 0 %}{{ page.title | escape }} er gratis å laste ned{% else %}{{ page.title | escape }} koster {{ app.formattedPrice | escape }}{% endif %}
       {%- if app.minimumOsVersion %} og krever iOS {{ app.minimumOsVersion }} eller nyere{% endif %}.
     </p>
-    <div class="screenshots">
-      {% for screenshot in app.screenshotUrls %}
-      <img itemprop="image" src="{{ screenshot }}" />
-      {% endfor %}
-    </div>
+    <ul class="screenshots">
+      {%- for screenshot in app.screenshotUrls %}
+      <li><img itemprop="image" src="{{ screenshot }}" alt="Skjermbilde {{ forloop.index }} av {{ page.title | escape }}" loading="lazy" /></li>
+      {%- endfor %}
+    </ul>
 
     <p itemprop="description">{{ app.description | newline_to_br }}</p>
     <h3>Hva er nytt</h3>
