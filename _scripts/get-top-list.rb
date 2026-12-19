@@ -2,13 +2,20 @@ require 'net/http'
 require 'json'
 require './_scripts/search.rb'
 
-url = "https://rss.marketingtools.apple.com/api/v2/no/apps/top-free/30/apps.json"
-uri = URI(url)
-response = Net::HTTP.get(uri)
-data = JSON.parse(response)['feed']
+# Norwegian App Store top lists to ingest.
+FEEDS = {
+  'top-free' => 'https://rss.marketingtools.apple.com/api/v2/no/apps/top-free/100/apps.json',
+  'top-paid' => 'https://rss.marketingtools.apple.com/api/v2/no/apps/top-paid/50/apps.json',
+}
 
-for i in 0..data['results'].length - 1
-  app = data['results'][i]
-  id = app['id']
-  search(id, '--y')
+FEEDS.each do |name, url|
+  response = Net::HTTP.get_response(URI(url))
+  unless response.is_a?(Net::HTTPSuccess)
+    puts "#{name}: got error code #{response.code}"
+    next
+  end
+
+  results = JSON.parse(response.body)['feed']['results']
+  puts "#{name}: #{results.length} apps"
+  results.each { |app| lookup(app['id']) }
 end
