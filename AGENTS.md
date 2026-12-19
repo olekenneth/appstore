@@ -19,10 +19,20 @@ enriched with data in `_data/apps/<slug>.json`.
    `published`). An app that is already stored keeps its slug (matched on
    `app_id`); new slugs transliterate æ/ø/å to ae/o/a. `search(term, force)` is
    the free-text variant for manual use (`ruby _scripts/search.rb <term>`).
+   `get-top-list.rb` also saves the current lists to `_data/toplist.json`
+   (used by `/populaere-apper/` and the front page).
 3. `_scripts/update.rb` — looks up full data via the iTunes Lookup API and writes
    `_data/apps/<slug>.json`.
+4. `_scripts/categories.rb` — groups apps by `primaryGenreName` into
+   `_data/categories.json` and writes one page per category under `kategori/`
+   (removing pages for empty categories). Norwegian names and slugs come from
+   `_data/genres.yml`; when the script warns about an unknown genre, add a line
+   there.
 
 The site is then built from the `_apps` collection using `_layouts/apps.html`.
+Page titles and meta descriptions for app pages come from
+`_includes/app-seo.html` (not jekyll-seo-tag). The live site is built by the
+GitHub Pages legacy builder (Jekyll 3.10, safe mode): no custom plugins.
 
 ## Denylist — prevent apps from being added
 
@@ -66,6 +76,7 @@ step:
 
    ```sh
    rm _apps/<slug>.md _data/apps/<slug>.json
+   ruby _scripts/categories.rb   # so categories.json no longer lists the slug
    ```
 
 3. **Prevent re-adding.** If the app could come back (e.g. it is on the top-free
