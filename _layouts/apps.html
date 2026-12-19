@@ -123,3 +123,34 @@ layout: default
 
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>
+
+{%- assign genre = site.data.genres[app.primaryGenreName] -%}
+{%- assign related_cat = site.data.categories[genre.slug] -%}
+{%- if related_cat and related_cat.apps.size > 1 -%}
+<section class="related">
+  <style type="text/css">
+    .related ul { list-style: none; margin: 0; display: flex; flex-wrap: wrap; }
+    .related li { width: 120px; margin: 0 12px 16px 0; text-align: center; font-size: 14px; }
+    .related img { width: 60px; height: 60px; border-radius: 13px; display: block; margin: 0 auto 4px; }
+  </style>
+  <h2>Lignende apper</h2>
+  <ul>
+    {%- assign shown = 0 -%}
+    {%- for slug in related_cat.apps -%}
+      {%- if slug != page.slug and shown < 6 -%}
+        {%- assign a = site.data.apps[slug] -%}
+        {%- if a -%}
+          {%- assign shown = shown | plus: 1 -%}
+          <li>
+            <a href="{{ '/apps/' | append: slug | append: '.html' | relative_url }}">
+              <img src="{{ a.artworkUrl100 }}" alt="App-ikon for {{ a.trackName | escape }}" loading="lazy" width="60" height="60" />
+              {{ a.trackName | escape }}
+            </a>
+          </li>
+        {%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+  </ul>
+  <p><a href="{{ '/kategori/' | append: genre.slug | append: '/' | relative_url }}">Flere apper i {{ related_cat.name }}</a></p>
+</section>
+{%- endif -%}
