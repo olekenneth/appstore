@@ -4,6 +4,6 @@ slug: tesla
 title: "Tesla"
 store: apple
 app_id: 582007913
-date: 2026-12-10T21:04:14Z
+date: 2026-12-20T00:13:27Z
 published: 2013-11-26T16:27:35Z
 ---

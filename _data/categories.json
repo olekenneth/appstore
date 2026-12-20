@@ -29,6 +29,7 @@
       "okta-verify",
       "nff-mobilbilletter",
       "worksoft",
+      "jump-desktop-rdp-vnc-fluid",
       "fribo"
     ]
   },
@@ -63,6 +64,7 @@
       "newprofilepic-picture-editor",
       "stop-motion-studio-pro",
       "travelboast-my-journey-routes",
+      "slow-shutter-cam",
       "tagstagram---hashtag-generator",
       "panorasplit-for-instagram",
       "lapse---take-together",
@@ -70,7 +72,8 @@
       "focovideo---music-video-editor",
       "squaready",
       "camera-remote-watch",
-      "face-morph---morph-2-faces"
+      "face-morph---morph-2-faces",
+      "camera-suite-for-gopro-hero"
     ]
   },
   "grafikk-og-design": {
@@ -101,6 +104,7 @@
       "sporty-norge",
       "mova",
       "tankevirus",
+      "stepler---walk--earn",
       "fresh-fitness",
       "go-active",
       "trygg-mat",
@@ -109,11 +113,14 @@
       "mila-by-camilla-lorentzen",
       "frifor",
       "bmi-calculator--weight-loss",
+      "lyfta-gym-tracker-workout-log",
       "grubl",
+      "streaks",
       "stolpejakten",
       "workoutdoors",
       "impulse-treningssenter",
       "vektklubb",
+      "healthfit",
       "skispor",
       "sporty24-norge",
       "fitnesspoint-app"
@@ -139,10 +146,11 @@
       "snarveien",
       "tesla",
       "bilista",
+      "hinge-dating-app-meet--date",
       "coca-cola-play--win-prizes",
       "smitten-dating-app",
-      "rabble-cashback",
       "instabox",
+      "rabble-cashback",
       "umax---become-hot",
       "bower-recycle--get-rewarded",
       "knitandnote-app-for-makers",
@@ -156,6 +164,7 @@
       "style-dna-your-pocket-stylist",
       "apple-invites",
       "chargo",
+      "stylebook",
       "plejd",
       "fbrik",
       "byvenn",
@@ -165,6 +174,7 @@
       "kojakt",
       "leafspy-pro",
       "rir-renovasjon",
+      "barseltid---oslo",
       "youth-on-demand",
       "hero-raiderdark-night",
       "home-e-smart-home"
@@ -192,6 +202,7 @@
       "egon-restaurant",
       "eatninja-mattilbud-i-byen-din",
       "digital-soppkontroll",
+      "love-manuela",
       "lett-norge",
       "matprat",
       "morgenlevering",
@@ -250,8 +261,11 @@
       "loopy-hd-looper",
       "cleartune",
       "findings-festival-2023",
+      "fl-studio-mobile",
       "festningen",
       "kadetten",
+      "vocal-pitch-monitor",
+      "blueprint-4-track",
       "theory-lessons",
       "deck-man-cassette-player",
       "sheeran-looper"
@@ -278,6 +292,7 @@
       "porsgrunn-kommune-parkering",
       "stengt-tunnel---er-veien-pen",
       "blitzerde-pro",
+      "brofri-hgvbus-route-planner",
       "light-pollution-map",
       "scooter-map---all-the-scooters"
     ]
@@ -308,6 +323,7 @@
       "liseberg",
       "sky-guide-ar-astronomy-finder",
       "1881-mobilsk",
+      "get-to-know-sami-languages",
       "aqua-nor",
       "min-gjenvinning"
     ]
@@ -335,8 +351,8 @@
       "claude-by-anthropic",
       "chaton---ai-chat-bot-assistant",
       "ask-ai---chat--get-answers",
-      "timetree-shared-calendar",
       "muse-from-meta",
+      "timetree-shared-calendar",
       "ai-chat-ai-smith-by-chatgpt",
       "chatgpt-chat-gpt-ai-with-gpt-3",
       "done-a-simple-habit-tracker",
@@ -346,7 +362,8 @@
       "goblin-tools",
       "whisper-notes---speech-to-text",
       "conduit-open-webui--ai",
-      "typedraw-your-notebook"
+      "typedraw-your-notebook",
+      "liiste"
     ]
   },
   "reise": {
@@ -406,6 +423,8 @@
       "utno",
       "vegkamera",
       "reiseklar",
+      "tripview",
+      "wikicamps-australia",
       "nerja-amigos---whats-on"
     ]
   },
@@ -625,6 +644,7 @@
       "delta---game-emulator",
       "my-eurovision-scoreboard",
       "elf-cam---santas-elf-tracker",
+      "blinkdrama---hd-short-dramas",
       "momento",
       "vw-genser",
       "hair-color-changer-fabby-look",
@@ -641,6 +661,8 @@
       "stavernfestivalen-2023",
       "vaulen-open-air",
       "layla",
+      "drink-the-ocean",
+      "face-witness",
       "hdo-player---fast-play-video",
       "live-tv---cricket-livelive-streaming"
     ]
@@ -727,6 +749,7 @@
       "slipper---power-to-the-people",
       "pocketid",
       "minrenovasjon",
+      "network-analyzer-pro-ip-tools",
       "brun-og-blid-solapp",
       "btfart",
       "vegvesen-trafikk",
@@ -741,6 +764,7 @@
       "roafid",
       "iconnecthue-for-philips-hue",
       "min-unifon---mobilapp",
+      "just-press-record",
       "wipr-2",
       "noir---dark-mode-for-safari",
       "varsom",
@@ -815,6 +839,7 @@
       "glede-app",
       "diggipay",
       "kredittbanken",
+      "my-pin-codes",
       "bambusa",
       "saga-energi",
       "kvittering"
