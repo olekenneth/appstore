@@ -30,7 +30,8 @@
       "nff-mobilbilletter",
       "worksoft",
       "jump-desktop-rdp-vnc-fluid",
-      "fribo"
+      "fribo",
+      "capitech-app"
     ]
   },
   "foto-og-video": {
@@ -67,13 +68,16 @@
       "slow-shutter-cam",
       "tagstagram---hashtag-generator",
       "panorasplit-for-instagram",
+      "photopills",
       "lapse---take-together",
       "nightcap-camera-long-exposure",
       "focovideo---music-video-editor",
       "squaready",
       "camera-remote-watch",
       "face-morph---morph-2-faces",
-      "camera-suite-for-gopro-hero"
+      "cinetemp",
+      "camera-suite-for-gopro-hero",
+      "undertekst-video-subtitles"
     ]
   },
   "grafikk-og-design": {
@@ -112,6 +116,7 @@
       "onskin---ai-product-scanner",
       "mila-by-camilla-lorentzen",
       "frifor",
+      "autosleep-watch-sleep-tracker",
       "bmi-calculator--weight-loss",
       "lyfta-gym-tracker-workout-log",
       "grubl",
@@ -123,7 +128,8 @@
       "healthfit",
       "skispor",
       "sporty24-norge",
-      "fitnesspoint-app"
+      "fitnesspoint-app",
+      "sporet"
     ]
   },
   "livsstil": {
@@ -158,6 +164,7 @@
       "baby-monitor-3g",
       "dyreid",
       "kiwi-pluss",
+      "dog-monitor",
       "tings",
       "ticketmaster",
       "obos",
@@ -172,6 +179,7 @@
       "big-day---event-countdown",
       "nintendo-today",
       "kojakt",
+      "spirit-talker-",
       "leafspy-pro",
       "rir-renovasjon",
       "barseltid---oslo",
@@ -228,7 +236,8 @@
       "slagappen",
       "oteria---skin-cancer-check",
       "squeezy",
-      "autosnore-snoring-recorder"
+      "autosnore-snoring-recorder",
+      "acupuncture-quiz---point-locations"
     ]
   },
   "musikk": {
@@ -249,6 +258,7 @@
       "garageband",
       "reverse-audio",
       "tonalenergy-tuner--metronome",
+      "norsk-radio-nettradio",
       "apple-music-classical",
       "kiwi---music-with-friends",
       "nintendo-music",
@@ -325,7 +335,8 @@
       "1881-mobilsk",
       "get-to-know-sami-languages",
       "aqua-nor",
-      "min-gjenvinning"
+      "min-gjenvinning",
+      "fishing-knots-pro"
     ]
   },
   "produktivitet": {
@@ -358,7 +369,9 @@
       "done-a-simple-habit-tracker",
       "focus-friend-by-hank-green",
       "deepseek---ai-assistant",
+      "due---reminders--timers",
       "unora",
+      "telefonterrorno-stopp-telefonsalg",
       "goblin-tools",
       "whisper-notes---speech-to-text",
       "conduit-open-webui--ai",
@@ -412,6 +425,7 @@
       "atb-mobillett",
       "dyreparken",
       "zvipp",
+      "happycow---vegan-food-near-you",
       "elaway",
       "taxifix",
       "akt-billett",
@@ -423,6 +437,7 @@
       "utno",
       "vegkamera",
       "reiseklar",
+      "liveatc-air-radio",
       "tripview",
       "wikicamps-australia",
       "nerja-amigos---whats-on"
@@ -515,8 +530,8 @@
       "font-keyboard",
       "clapper-video-live-chat",
       "nowchat---random-video-chat",
-      "hipal",
       "bluesky-social",
+      "hipal",
       "odnoklassniki--",
       "fonts--keyboard-",
       "voffii",
@@ -590,6 +605,8 @@
       "dana-cup-hjrring",
       "birkebeiner-2025",
       "norway-cup-2022",
+      "bua",
+      "qz-fitness",
       "fut-fc24",
       "betsson---sports-predictions",
       "the-official-vasaloppet-app",
@@ -648,8 +665,8 @@
       "momento",
       "vw-genser",
       "hair-color-changer-fabby-look",
-      "ticketco-wallet",
       "untraced-find-the-suspect",
+      "ticketco-wallet",
       "time-warp---live-video-filters",
       "eventim-norge",
       "eurovision-song-contest",
@@ -664,7 +681,8 @@
       "drink-the-ocean",
       "face-witness",
       "hdo-player---fast-play-video",
-      "live-tv---cricket-livelive-streaming"
+      "live-tv---cricket-livelive-streaming",
+      "one-million-coins"
     ]
   },
   "utdanning": {
@@ -696,6 +714,7 @@
       "6000-words---learn-norwegian-language--vocabulary",
       "akademika",
       "ankimobile-flashcards",
+      "skyview",
       "student-id",
       "bogga-times-tables",
       "fysiske-tester-i-forsvaret",
@@ -704,7 +723,8 @@
       "ems",
       "school-hack",
       "transponder-tilstede",
-      "digisim-nurse-training"
+      "digisim-nurse-training",
+      "physics---learn-and-teach"
     ]
   },
   "verktoy": {
@@ -733,8 +753,8 @@
       "gudbrandsdalenergi",
       "bump-ex-zenly-team",
       "kia-app",
-      "vivaldi-powerful-web-browser",
       "swipewipe-photo-cleaner",
+      "vivaldi-powerful-web-browser",
       "mitt-fortum-norge",
       "tv-cast-for-chromecast-",
       "helgeland-kraft",
@@ -769,14 +789,18 @@
       "noir---dark-mode-for-safari",
       "varsom",
       "rfd",
+      "achoo-html-viewer--inspector",
       "mitt-sim",
+      "shadowrocket",
       "yvar",
       "min-trv",
       "arendalsuka",
       "askerid",
+      "bz-battery",
       "jmaremotespro",
       "rupteur-sensor",
       "thermometer-pro--no-ads",
+      "total-refresh-for-safari",
       "vesc-tool",
       "wrapped-for-instagram"
     ]
