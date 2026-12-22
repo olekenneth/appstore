@@ -31,7 +31,8 @@
       "worksoft",
       "jump-desktop-rdp-vnc-fluid",
       "fribo",
-      "capitech-app"
+      "capitech-app",
+      "eagleeyes-plus"
     ]
   },
   "foto-og-video": {
@@ -73,11 +74,14 @@
       "nightcap-camera-long-exposure",
       "focovideo---music-video-editor",
       "squaready",
+      "astroshader",
       "camera-remote-watch",
       "face-morph---morph-2-faces",
       "cinetemp",
+      "procam-mk-ii---pro-camera",
       "camera-suite-for-gopro-hero",
-      "undertekst-video-subtitles"
+      "undertekst-video-subtitles",
+      "very-good-camera"
     ]
   },
   "grafikk-og-design": {
@@ -90,7 +94,8 @@
       "dream-by-wombo",
       "wonder---ai-art-generator",
       "procreate-pocket",
-      "icon-changer---widget-theme"
+      "icon-changer---widget-theme",
+      "vectorize-2"
     ]
   },
   "helse-og-trening": {
@@ -125,11 +130,11 @@
       "workoutdoors",
       "impulse-treningssenter",
       "vektklubb",
-      "healthfit",
       "skispor",
+      "healthfit",
       "sporty24-norge",
-      "fitnesspoint-app",
-      "sporet"
+      "sporet",
+      "fitnesspoint-app"
     ]
   },
   "livsstil": {
@@ -237,7 +242,8 @@
       "oteria---skin-cancer-check",
       "squeezy",
       "autosnore-snoring-recorder",
-      "acupuncture-quiz---point-locations"
+      "acupuncture-quiz---point-locations",
+      "echo-quant-tte-calculator"
     ]
   },
   "musikk": {
@@ -256,6 +262,7 @@
       "beat-maker-pro---dj-drum-pad",
       "smule---the-1-singing-app",
       "garageband",
+      "forscore",
       "reverse-audio",
       "tonalenergy-tuner--metronome",
       "norsk-radio-nettradio",
@@ -268,6 +275,7 @@
       "broadcast-events",
       "koala-sampler--beat-maker",
       "vocal-range-finder---sing-whiz",
+      "audioshare",
       "loopy-hd-looper",
       "cleartune",
       "findings-festival-2023",
@@ -277,6 +285,8 @@
       "vocal-pitch-monitor",
       "blueprint-4-track",
       "theory-lessons",
+      "aumchord",
+      "528-player",
       "deck-man-cassette-player",
       "sheeran-looper"
     ]
@@ -369,6 +379,7 @@
       "done-a-simple-habit-tracker",
       "focus-friend-by-hank-green",
       "deepseek---ai-assistant",
+      "authenticator-app-",
       "due---reminders--timers",
       "unora",
       "telefonterrorno-stopp-telefonsalg",
@@ -376,7 +387,8 @@
       "whisper-notes---speech-to-text",
       "conduit-open-webui--ai",
       "typedraw-your-notebook",
-      "liiste"
+      "liiste",
+      "wifi-controller-esp8266"
     ]
   },
   "reise": {
@@ -436,11 +448,13 @@
       "time-park",
       "utno",
       "vegkamera",
+      "manager-for-scooters",
       "reiseklar",
       "liveatc-air-radio",
       "tripview",
       "wikicamps-australia",
-      "nerja-amigos---whats-on"
+      "nerja-amigos---whats-on",
+      "steward-turbulence-forecast"
     ]
   },
   "shopping": {
@@ -484,6 +498,7 @@
       "studentkortet",
       "adidas-confirmed",
       "kupp",
+      "kappahl",
       "kitchn",
       "trumf",
       "spar",
@@ -609,6 +624,7 @@
       "qz-fitness",
       "fut-fc24",
       "betsson---sports-predictions",
+      "bootfinder-by-snowhow",
       "the-official-vasaloppet-app",
       "biathlon-shooting-app",
       "bmw-berlin-marathon-2024",
@@ -616,7 +632,8 @@
       "fispoints-2027",
       "live-cricket-hd-tv",
       "live-cricket-tv--live-cricket-score-updare",
-      "lydighetsappen"
+      "lydighetsappen",
+      "smoretips"
     ]
   },
   "underholdning": {
@@ -664,8 +681,9 @@
       "blinkdrama---hd-short-dramas",
       "momento",
       "vw-genser",
-      "hair-color-changer-fabby-look",
       "untraced-find-the-suspect",
+      "hair-color-changer-fabby-look",
+      "iptv-smart-pro---4k-live-tv",
       "ticketco-wallet",
       "time-warp---live-video-filters",
       "eventim-norge",
@@ -678,11 +696,13 @@
       "stavernfestivalen-2023",
       "vaulen-open-air",
       "layla",
+      "vidi--media-center",
       "drink-the-ocean",
       "face-witness",
       "hdo-player---fast-play-video",
       "live-tv---cricket-livelive-streaming",
-      "one-million-coins"
+      "one-million-coins",
+      "tiny-computers"
     ]
   },
   "utdanning": {
@@ -724,7 +744,17 @@
       "school-hack",
       "transponder-tilstede",
       "digisim-nurse-training",
+      "itrain-b737ng",
       "physics---learn-and-teach"
+    ]
+  },
+  "utviklerverktoy": {
+    "name": "Utviklerverktøy",
+    "genres": [
+      "Developer Tools"
+    ],
+    "apps": [
+      "bluetooth-toolbox-ble-debugger"
     ]
   },
   "verktoy": {
@@ -794,8 +824,10 @@
       "shadowrocket",
       "yvar",
       "min-trv",
+      "forscan-lite---for-ford-mazda",
       "arendalsuka",
       "askerid",
+      "auto-refresh-web-page-monitor",
       "bz-battery",
       "jmaremotespro",
       "rupteur-sensor",
@@ -820,7 +852,8 @@
       "aurora-forecast",
       "aurora-now---northern-lights",
       "northern-light-aurora-forecast",
-      "skisporet"
+      "skisporet",
+      "yowindow-weather"
     ]
   },
   "okonomi": {
