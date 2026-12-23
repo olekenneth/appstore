@@ -48,6 +48,7 @@
       "zoomerang---music-video-editor",
       "twitch-live-game-streaming",
       "faceapp---ai-face-editor",
+      "canva-ai-video--photo-editor",
       "vsco-photo--video-editor",
       "capcut---photo--video-editor",
       "google-photos",
@@ -69,6 +70,7 @@
       "travelboast-my-journey-routes",
       "slow-shutter-cam",
       "tagstagram---hashtag-generator",
+      "print-to-size",
       "panorasplit-for-instagram",
       "photopills",
       "lapse---take-together",
@@ -243,6 +245,7 @@
       "patientsky",
       "hjelp-113",
       "drdropin",
+      "monash-fodmap-diet",
       "helseboka",
       "slagappen",
       "oteria---skin-cancer-check",
@@ -301,6 +304,7 @@
       "aumchord",
       "528-player",
       "deck-man-cassette-player",
+      "ivypod",
       "sheeran-looper"
     ]
   },
@@ -326,6 +330,7 @@
       "stengt-tunnel---er-veien-pen",
       "blitzerde-pro",
       "brofri-hgvbus-route-planner",
+      "engine-sounds--car-dashboard",
       "light-pollution-map",
       "scooter-map---all-the-scooters"
     ]
@@ -707,6 +712,7 @@
       "iptv-smart-pro---4k-live-tv",
       "ticketco-wallet",
       "time-warp---live-video-filters",
+      "vgtv",
       "eventim-norge",
       "eurovision-song-contest",
       "skl",
@@ -718,10 +724,13 @@
       "vaulen-open-air",
       "layla",
       "vidi--media-center",
+      "combine-two-faces-with-facemix",
       "drink-the-ocean",
       "face-witness",
       "hdo-player---fast-play-video",
+      "hey-duggee-the-exploring-app",
       "live-tv---cricket-livelive-streaming",
+      "luminatv-iptv-player",
       "one-million-coins",
       "tiny-computers"
     ]
@@ -763,7 +772,9 @@
       "mine-studier",
       "ems",
       "nighty-night-circus",
+      "tegn-til-tale",
       "school-hack",
+      "pettsons-inventions-3",
       "transponder-tilstede",
       "digisim-nurse-training",
       "itrain-b737ng",
@@ -853,9 +864,11 @@
       "bz-battery",
       "elbilsmart--ev-calculator",
       "jmaremotespro",
+      "no-reel-for-instagram",
       "rupteur-sensor",
       "thermometer-pro--no-ads",
       "total-refresh-for-safari",
+      "transcend-theory",
       "vesc-tool",
       "wrapped-for-instagram"
     ]
