@@ -7,7 +7,8 @@
     "apps": [
       "nextory-audiobooks--e-books",
       "bookis",
-      "bookbeat-audiobooks--e-books"
+      "bookbeat-audiobooks--e-books",
+      "app-841875549"
     ]
   },
   "forretning": {
@@ -167,8 +168,8 @@
       "bilista",
       "hinge-dating-app-meet--date",
       "coca-cola-play--win-prizes",
-      "smitten-dating-app",
       "instabox",
+      "smitten-dating-app",
       "rabble-cashback",
       "umax---become-hot",
       "bower-recycle--get-rewarded",
@@ -181,6 +182,7 @@
       "tings",
       "ticketmaster",
       "obos",
+      "cloud-baby-monitor",
       "style-dna-your-pocket-stylist",
       "apple-invites",
       "chargo",
@@ -212,8 +214,8 @@
       "wolt-delivery-food-and-more",
       "foodora-food--groceries",
       "peppes-pizza-20",
-      "burger-king-norge",
       "mcdonalds",
+      "burger-king-norge",
       "vinmonopolet",
       "dominos-pizza-norway",
       "pizzabakeren-norge",
@@ -224,12 +226,12 @@
       "eatninja-mattilbud-i-byen-din",
       "digital-soppkontroll",
       "love-manuela",
-      "lett-norge",
       "morgenlevering",
+      "lett-norge",
       "matprat",
       "enhverno",
-      "neat-by-kaaypee",
-      "digg-pizza"
+      "digg-pizza",
+      "neat-by-kaaypee"
     ]
   },
   "medisin": {
@@ -290,6 +292,7 @@
       "audioshare",
       "loopy-hd-looper",
       "cleartune",
+      "aum---audio-mixer",
       "mconnect-player",
       "tenuto",
       "findings-festival-2023",
@@ -303,6 +306,7 @@
       "theory-lessons",
       "aumchord",
       "528-player",
+      "accordview",
       "deck-man-cassette-player",
       "ivypod",
       "sheeran-looper"
@@ -403,6 +407,7 @@
       "unora",
       "telefonterrorno-stopp-telefonsalg",
       "goblin-tools",
+      "aiko",
       "skiftkalender",
       "whisper-notes---speech-to-text",
       "conduit-open-webui--ai",
@@ -410,6 +415,7 @@
       "typedraw-your-notebook",
       "kan-do-project-management",
       "liiste",
+      "nishiki-list",
       "wifi-controller-esp8266"
     ]
   },
@@ -444,8 +450,8 @@
       "airalo-esim-for-travel--data",
       "vsttrafik-to-go",
       "if-travel",
-      "dott--unlock-your-city",
       "atb",
+      "dott--unlock-your-city",
       "entur---journey-planner",
       "peakfinder",
       "been",
@@ -476,7 +482,8 @@
       "tripview",
       "wikicamps-australia",
       "nerja-amigos---whats-on",
-      "steward-turbulence-forecast"
+      "steward-turbulence-forecast",
+      "tripcut-travel-video-maker"
     ]
   },
   "shopping": {
@@ -526,8 +533,8 @@
       "spar",
       "mine-gavekort",
       "min-shopping",
-      "apotek-1",
       "spenn--loyalty-currency",
+      "apotek-1",
       "blivakker",
       "dinekupp",
       "taobao",
@@ -703,6 +710,7 @@
       "delta---game-emulator",
       "gse-smart-iptv-pro",
       "my-eurovision-scoreboard",
+      "reelygo---stream-short-dramas",
       "elf-cam---santas-elf-tracker",
       "blinkdrama---hd-short-dramas",
       "momento",
@@ -723,7 +731,9 @@
       "stavernfestivalen-2023",
       "vaulen-open-air",
       "layla",
+      "scroll-wrapped",
       "vidi--media-center",
+      "beer-tap-fill-up",
       "combine-two-faces-with-facemix",
       "drink-the-ocean",
       "face-witness",
@@ -732,6 +742,8 @@
       "live-tv---cricket-livelive-streaming",
       "luminatv-iptv-player",
       "one-million-coins",
+      "potato-please",
+      "reindeer-radar-santa-tracker",
       "tiny-computers"
     ]
   },
@@ -778,6 +790,8 @@
       "transponder-tilstede",
       "digisim-nurse-training",
       "itrain-b737ng",
+      "looksay",
+      "namehim",
       "physics---learn-and-teach"
     ]
   },
@@ -852,10 +866,12 @@
       "noir---dark-mode-for-safari",
       "varsom",
       "rfd",
+      "frame-crop--art-mode",
       "achoo-html-viewer--inspector",
       "mitt-sim",
       "shadowrocket",
       "yvar",
+      "browser-web-search-via-google",
       "min-trv",
       "forscan-lite---for-ford-mazda",
       "arendalsuka",
@@ -863,9 +879,11 @@
       "auto-refresh-web-page-monitor",
       "bz-battery",
       "elbilsmart--ev-calculator",
+      "haptic-interval-timer",
       "jmaremotespro",
       "no-reel-for-instagram",
       "rupteur-sensor",
+      "scan-my-t3sla",
       "thermometer-pro--no-ads",
       "total-refresh-for-safari",
       "transcend-theory",
@@ -925,6 +943,7 @@
       "otp-one-time-password",
       "bybit-buy--trade-crypto",
       "phantom---crypto-wallet",
+      "optius-save-on-your-groceries",
       "notodden-energi",
       "tf-bank-norge",
       "gateio-buy-bitcoin--crypto",
