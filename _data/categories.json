@@ -10,7 +10,8 @@
       "bookis",
       "bookbeat-audiobooks--e-books",
       "app-841875549",
-      "nighty-night-forest"
+      "nighty-night-forest",
+      "syng-med"
     ]
   },
   "forretning": {
@@ -32,8 +33,8 @@
       "okta-verify",
       "nff-mobilbilletter",
       "worksoft",
-      "jump-desktop-rdp-vnc-fluid",
       "fribo",
+      "jump-desktop-rdp-vnc-fluid",
       "capitech-app",
       "eagleeyes-plus",
       "barcode---to-web-scanner"
@@ -77,9 +78,9 @@
       "stop-motion-studio-pro",
       "travelboast-my-journey-routes",
       "slow-shutter-cam",
+      "instax-up--scan-instax-photos",
       "tagstagram---hashtag-generator",
       "print-to-size",
-      "instax-up--scan-instax-photos",
       "panorasplit-for-instagram",
       "photopills",
       "lapse---take-together",
@@ -125,6 +126,7 @@
       "strava-run-bike-hike",
       "google-health-fitbit",
       "oral-b",
+      "betterme-well-being-coach",
       "mia-health",
       "finch-self-care-pet",
       "garmin-connect",
@@ -147,6 +149,7 @@
       "lyfta-gym-tracker-workout-log",
       "grubl",
       "philips-sonicare",
+      "bitepal-ai-calorie-tracker",
       "streaks",
       "huawei-health-europe",
       "heartwatch-heart-rate-tracker",
@@ -161,9 +164,10 @@
       "sporty24-norge",
       "coros",
       "plumpy---breastfeed-baby-log",
-      "sporet",
       "fitnesspoint-app",
-      "stress-free-with-aj"
+      "sporet",
+      "stress-free-with-aj",
+      "miles-running-pet"
     ]
   },
   "livsstil": {
@@ -220,10 +224,13 @@
       "nintendo-today",
       "kojakt",
       "spirit-talker-",
+      "knitcalc",
       "leafspy-pro",
       "rir-renovasjon",
       "barseltid---oslo",
       "youth-on-demand",
+      "strikkebasen",
+      "chess-clock-game-timer",
       "hero-raiderdark-night",
       "home-e-smart-home"
     ]
@@ -251,13 +258,14 @@
       "egon-restaurant",
       "eatninja-mattilbud-i-byen-din",
       "digital-soppkontroll",
-      "love-manuela",
       "morgenlevering",
+      "love-manuela",
       "lett-norge",
       "matprat",
       "enhverno",
       "digg-pizza",
-      "neat-by-kaaypee"
+      "neat-by-kaaypee",
+      "pyttogpanne"
     ]
   },
   "medisin": {
@@ -328,6 +336,7 @@
       "aum---audio-mixer",
       "ableton-note",
       "mconnect-player",
+      "intune--tuning-practice",
       "tenuto",
       "findings-festival-2023",
       "fl-studio-mobile",
@@ -344,7 +353,8 @@
       "accordview",
       "deck-man-cassette-player",
       "ivypod",
-      "sheeran-looper"
+      "sheeran-looper",
+      "sions-sanger"
     ]
   },
   "navigasjon": {
@@ -360,6 +370,7 @@
       "apcoa-flow",
       "recharge-elbillading",
       "uno-x",
+      "sun-seeker---tracker--compass",
       "speedometer",
       "autopay---park--charge",
       "skiappen",
@@ -431,8 +442,8 @@
       "telenor-mbn",
       "chatbox---ai-chat-with-chatbot",
       "claude-by-anthropic",
-      "chaton---ai-chat-bot-assistant",
       "muse-from-meta",
+      "chaton---ai-chat-bot-assistant",
       "ask-ai---chat--get-answers",
       "timetree-shared-calendar",
       "ai-chat-ai-smith-by-chatgpt",
@@ -440,7 +451,9 @@
       "done-a-simple-habit-tracker",
       "focus-friend-by-hank-green",
       "deepseek---ai-assistant",
+      "mobilefamilytree-11",
       "authenticator-app-",
+      "scrivener",
       "due---reminders--timers",
       "unora",
       "telefonterrorno-stopp-telefonsalg",
@@ -449,6 +462,7 @@
       "aiko",
       "skiftkalender",
       "whisper-notes---speech-to-text",
+      "parchment-agenda--daily-note",
       "conduit-open-webui--ai",
       "normaltariffen",
       "typedraw-your-notebook",
@@ -521,8 +535,8 @@
       "liveatc-air-radio",
       "tripview",
       "wikicamps-australia",
-      "nerja-amigos---whats-on",
       "steward-turbulence-forecast",
+      "nerja-amigos---whats-on",
       "tripcut-travel-video-maker"
     ]
   },
@@ -540,6 +554,7 @@
       "hm---we-love-fashion",
       "etilbudsavis",
       "circle-k",
+      "booztcom",
       "shein-fashion-shopping-online",
       "aliexpress-shopping-app",
       "meny",
@@ -584,6 +599,7 @@
       "flying-tiger-copenhagen-club",
       "byporten",
       "only-stores",
+      "coop-key",
       "holdbart-handleklubb"
     ]
   },
@@ -627,6 +643,7 @@
       "toksave---repost-video-for-tik",
       "moillrock",
       "teleguard",
+      "koko---ai-art--friends",
       "threads-for-insta"
     ]
   },
@@ -742,6 +759,7 @@
       "reelshort---short-movie--tv",
       "goodshort---short-dramas-hub",
       "idice",
+      "dramawave---dramas--reels",
       "alle-mot-1",
       "podme-premium-podcast-player",
       "svar-o-meter",
@@ -753,8 +771,8 @@
       "vibeshort-ai-drama-series",
       "flickreels---ai-story--drama",
       "queue---find-movies--shows",
-      "delta---game-emulator",
       "reelygo---stream-short-dramas",
+      "delta---game-emulator",
       "gse-smart-iptv-pro",
       "my-eurovision-scoreboard",
       "elf-cam---santas-elf-tracker",
@@ -765,8 +783,8 @@
       "hair-color-changer-fabby-look",
       "iptv-smart-pro---4k-live-tv",
       "ticketco-wallet",
-      "time-warp---live-video-filters",
       "vgtv",
+      "time-warp---live-video-filters",
       "eventim-norge",
       "hiro-speaker",
       "eurovision-song-contest",
@@ -840,6 +858,9 @@
       "tegn-til-tale",
       "school-hack",
       "pettsons-inventions-3",
+      "gruffalo-games",
+      "learn-saami-northern",
+      "tiny-firefighters-kids-app",
       "transponder-tilstede",
       "digisim-nurse-training",
       "looksay",
@@ -931,9 +952,11 @@
       "shadowrocket",
       "yvar",
       "browser-web-search-via-google",
+      "ipgmail",
       "min-trv",
       "forscan-lite---for-ford-mazda",
       "arendalsuka",
+      "watt-charging-speed",
       "askerid",
       "alarmbud",
       "auto-refresh-web-page-monitor",
@@ -952,6 +975,7 @@
       "total-refresh-for-safari",
       "transcend-theory",
       "vesc-tool",
+      "what-plane-overhead-widget",
       "wrapped-for-instagram"
     ]
   },
@@ -973,6 +997,7 @@
       "skisporet",
       "my-moon-phase-pro---alerts",
       "yowindow-weather",
+      "my-tide-times-pro---tide-chart",
       "wdliveapp",
       "dresssmart"
     ]
