@@ -5,6 +5,7 @@
       "Book"
     ],
     "apps": [
+      "storytel---audiobooks-library",
       "amazon-kindle-reading-app",
       "nextory-audiobooks--e-books",
       "bookis",
@@ -35,6 +36,7 @@
       "worksoft",
       "fribo",
       "jump-desktop-rdp-vnc-fluid",
+      "ftp-client-pro",
       "capitech-app",
       "eagleeyes-plus",
       "barcode---to-web-scanner"
@@ -98,6 +100,9 @@
       "camera-suite-for-gopro-hero",
       "chromagraph-camera",
       "corecam",
+      "fullpage-screenshot-for-safari",
+      "lumariver-depth-of-field",
+      "shuttr-shutter-speed-tester",
       "undertekst-video-subtitles",
       "very-good-camera"
     ]
@@ -164,8 +169,8 @@
       "sporty24-norge",
       "coros",
       "plumpy---breastfeed-baby-log",
-      "fitnesspoint-app",
       "sporet",
+      "fitnesspoint-app",
       "stress-free-with-aj",
       "miles-running-pet"
     ]
@@ -230,7 +235,9 @@
       "barseltid---oslo",
       "youth-on-demand",
       "strikkebasen",
+      "bead-pattern-maker-pegtrace",
       "chess-clock-game-timer",
+      "duofridge",
       "hero-raiderdark-night",
       "home-e-smart-home"
     ]
@@ -327,6 +334,7 @@
       "anker-soundcore",
       "radio-garden-live",
       "idrumtune-precision-drum-tuner",
+      "radio---alle-norske-dab-fm-og-nettkanaler-samlet",
       "broadcast-events",
       "koala-sampler--beat-maker",
       "vocal-range-finder---sing-whiz",
@@ -462,14 +470,19 @@
       "aiko",
       "skiftkalender",
       "whisper-notes---speech-to-text",
+      "untrap-for-youtube",
+      "keepassium-pro-keepass",
       "parchment-agenda--daily-note",
       "conduit-open-webui--ai",
       "normaltariffen",
       "typedraw-your-notebook",
+      "xsearch-for-safari",
       "ifacialmocap",
       "kan-do-project-management",
       "liiste",
       "nishiki-list",
+      "remove-ads-from-google-search",
+      "tampermonkey",
       "wifi-controller-esp8266"
     ]
   },
@@ -537,6 +550,7 @@
       "wikicamps-australia",
       "steward-turbulence-forecast",
       "nerja-amigos---whats-on",
+      "rio-de-janeiro-metro",
       "tripcut-travel-video-maker"
     ]
   },
@@ -714,6 +728,7 @@
       "betsson---sports-predictions",
       "rallyappen",
       "bootfinder-by-snowhow",
+      "loyper-lngdspar--loipen",
       "the-official-vasaloppet-app",
       "biathlon-shooting-app",
       "bmw-berlin-marathon-2024",
@@ -791,8 +806,10 @@
       "skl",
       "lsapp",
       "neon-festival",
+      "bitcoin-miner-cpu-btc-gold",
       "handshake---lets-agree",
       "idyll-festivalen",
+      "pocket-god",
       "stavernfestivalen-2023",
       "vaulen-open-air",
       "plezy-media-server-client",
@@ -839,6 +856,7 @@
       "gizmo-ai-flashcards",
       "flyt-foresatt",
       "min-skole---foresatt",
+      "babblarna",
       "little-builders",
       "mykid",
       "artsorakel",
@@ -849,6 +867,7 @@
       "ankimobile-flashcards",
       "skyview",
       "student-id",
+      "toca-hair-salon-2",
       "bogga-times-tables",
       "fysiske-tester-i-forsvaret",
       "noa-notice-of-attendance",
@@ -867,6 +886,7 @@
       "qubitunes",
       "ce5-contact",
       "itrain-b737ng",
+      "klokko-learn-to-tell-time",
       "namehim",
       "physics---learn-and-teach"
     ]
@@ -877,7 +897,9 @@
       "Developer Tools"
     ],
     "apps": [
-      "bluetooth-toolbox-ble-debugger"
+      "bluetooth-toolbox-ble-debugger",
+      "color-converculator-plus",
+      "gaugely-for-grafana"
     ]
   },
   "verktoy": {
@@ -952,6 +974,7 @@
       "shadowrocket",
       "yvar",
       "browser-web-search-via-google",
+      "shift-calendar-pro",
       "ipgmail",
       "min-trv",
       "forscan-lite---for-ford-mazda",
@@ -961,8 +984,10 @@
       "alarmbud",
       "auto-refresh-web-page-monitor",
       "bz-battery",
+      "cairnos",
       "elbilsmart--ev-calculator",
       "haptic-interval-timer",
+      "https-guard-pro-bypass-sni",
       "jmaremotespro",
       "linkback",
       "no-reel-for-instagram",
@@ -971,10 +996,12 @@
       "resistor-tools-pro",
       "rupteur-sensor",
       "scan-my-t3sla",
+      "stavanger-tommekalender",
       "thermometer-pro--no-ads",
       "total-refresh-for-safari",
       "transcend-theory",
       "vesc-tool",
+      "website-downloader--copier",
       "what-plane-overhead-widget",
       "wrapped-for-instagram"
     ]
@@ -1031,6 +1058,7 @@
       "curve--supercharge-your-money",
       "storebrand-bank",
       "resurs-bank",
+      "svea-pay",
       "otp-one-time-password",
       "bybit-buy--trade-crypto",
       "phantom---crypto-wallet",
