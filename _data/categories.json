@@ -12,7 +12,9 @@
       "bookbeat-audiobooks--e-books",
       "app-841875549",
       "nighty-night-forest",
-      "syng-med"
+      "bookbuddy-pro-book-tracker",
+      "syng-med",
+      "wicca-spellbook"
     ]
   },
   "forretning": {
@@ -71,6 +73,7 @@
       "polaroid-hiprint",
       "ai-art---ai-image-generator",
       "crazy-helium-funny-face-booth",
+      "scrl-photo-collage-maker",
       "lumafusion",
       "epik---ai-photo-editor",
       "1-second-everyday-video-diary",
@@ -88,6 +91,7 @@
       "lapse---take-together",
       "rarevision-vhs-retro-cam",
       "nightcap-camera-long-exposure",
+      "camera-m---pro-manual-camera",
       "multdev-map-animations",
       "focovideo---music-video-editor",
       "squaready",
@@ -172,7 +176,9 @@
       "sporet",
       "fitnesspoint-app",
       "stress-free-with-aj",
-      "miles-running-pet"
+      "klench-kegel-trainer",
+      "miles-running-pet",
+      "tech-neck-posture-exercises"
     ]
   },
   "livsstil": {
@@ -234,10 +240,12 @@
       "rir-renovasjon",
       "barseltid---oslo",
       "youth-on-demand",
+      "lets-talk---for-couples",
       "strikkebasen",
       "bead-pattern-maker-pegtrace",
       "chess-clock-game-timer",
       "duofridge",
+      "giftiq",
       "hero-raiderdark-night",
       "home-e-smart-home"
     ]
@@ -297,7 +305,8 @@
       "autosnore-snoring-recorder",
       "optodrum",
       "acupuncture-quiz---point-locations",
-      "echo-quant-tte-calculator"
+      "echo-quant-tte-calculator",
+      "squeezy-men"
     ]
   },
   "musikk": {
@@ -344,6 +353,7 @@
       "aum---audio-mixer",
       "ableton-note",
       "mconnect-player",
+      "pano-tuner--chromatic-tuner",
       "intune--tuning-practice",
       "tenuto",
       "findings-festival-2023",
@@ -426,6 +436,7 @@
       "min-gjenvinning",
       "fishing-knots-pro",
       "knot-iq-3d-knot-tying",
+      "bimma-ewd---wiring-diagrams",
       "bimmerrefs"
     ]
   },
@@ -456,6 +467,7 @@
       "timetree-shared-calendar",
       "ai-chat-ai-smith-by-chatgpt",
       "chatgpt-chat-gpt-ai-with-gpt-3",
+      "pixa---year-in-pixels",
       "done-a-simple-habit-tracker",
       "focus-friend-by-hank-green",
       "deepseek---ai-assistant",
@@ -467,6 +479,7 @@
       "telefonterrorno-stopp-telefonsalg",
       "goblin-tools",
       "1writer---markdown-text-editor",
+      "socialfocus-hide-distractions",
       "aiko",
       "skiftkalender",
       "whisper-notes---speech-to-text",
@@ -526,6 +539,7 @@
       "circ---electric-scooters",
       "ruterbillett",
       "fram",
+      "saily-esim-data-for-travel",
       "skistar",
       "svipper",
       "google-earth",
@@ -548,6 +562,8 @@
       "liveatc-air-radio",
       "tripview",
       "wikicamps-australia",
+      "doha-airport-info-doh--radar",
+      "leap-card",
       "steward-turbulence-forecast",
       "nerja-amigos---whats-on",
       "rio-de-janeiro-metro",
@@ -727,11 +743,13 @@
       "fut-fc24",
       "betsson---sports-predictions",
       "rallyappen",
+      "skismoring---grad-for-grad",
       "bootfinder-by-snowhow",
       "loyper-lngdspar--loipen",
       "the-official-vasaloppet-app",
       "biathlon-shooting-app",
       "bmw-berlin-marathon-2024",
+      "skimaps---download-trail-maps",
       "trax-dog-tracking-log",
       "ultimate-sport-service-live",
       "equijump",
@@ -739,7 +757,8 @@
       "live-cricket-hd-tv",
       "live-cricket-tv--live-cricket-score-updare",
       "lydighetsappen",
-      "smoretips"
+      "smoretips",
+      "taikai-kumite-scoreboard"
     ]
   },
   "underholdning": {
@@ -812,10 +831,11 @@
       "pocket-god",
       "stavernfestivalen-2023",
       "vaulen-open-air",
+      "nighty-night",
       "plezy-media-server-client",
       "smartrace-for-carrera-digital",
-      "layla",
       "scroll-wrapped",
+      "layla",
       "vidi--media-center",
       "ye-said",
       "beer-tap-fill-up",
@@ -861,6 +881,7 @@
       "mykid",
       "artsorakel",
       "itslearning",
+      "brio-world---railway",
       "fotspor",
       "6000-words---learn-norwegian-language--vocabulary",
       "akademika",
@@ -885,6 +906,7 @@
       "looksay",
       "qubitunes",
       "ce5-contact",
+      "cfop-learning",
       "itrain-b737ng",
       "klokko-learn-to-tell-time",
       "namehim",
@@ -948,6 +970,7 @@
       "pocketid",
       "minrenovasjon",
       "network-analyzer-pro-ip-tools",
+      "adblock",
       "nothing-x",
       "brun-og-blid-solapp",
       "btfart",
@@ -959,6 +982,7 @@
       "norgesvask",
       "themes-widget-icons-packs-15",
       "defigo-v2",
+      "geofency---time-tracking",
       "pi-browser",
       "roafid",
       "iconnecthue-for-philips-hue",
@@ -985,6 +1009,7 @@
       "auto-refresh-web-page-monitor",
       "bz-battery",
       "cairnos",
+      "chuff",
       "elbilsmart--ev-calculator",
       "haptic-interval-timer",
       "https-guard-pro-bypass-sni",

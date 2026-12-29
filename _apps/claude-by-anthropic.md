@@ -4,6 +4,6 @@ slug: claude-by-anthropic
 title: "Claude by Anthropic"
 store: apple
 app_id: 6473753684
-date: 2026-12-24T15:04:30Z
+date: 2026-12-29T12:11:27Z
 published: 2024-05-13T07:00:00Z
 ---
