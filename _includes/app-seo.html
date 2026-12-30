@@ -9,6 +9,15 @@
   {%- assign seo_title = page.title | append: " – last ned til iPhone | " | append: site.title -%}
   {%- assign seo_get = "" -%}
 {%- endif -%}
+{%- comment -%}
+  Title test from 2026-12-30: apps with an even app_id get the title format used
+  before 2026-12-19 ("<name> | App Store"); odd ones keep the new title. Compare
+  the two groups in Search Console, then keep one format and remove this block.
+{%- endcomment -%}
+{%- assign seo_group = page.app_id | modulo: 2 -%}
+{%- if seo_group == 0 -%}
+  {%- assign seo_title = page.title | append: " | " | append: site.title -%}
+{%- endif -%}
 {%- capture seo_desc -%}
   Last ned {{ page.title }} {{ seo_get }}til iPhone og iPad.
   {%- if app.artistName %} Fra {{ app.artistName }}.{% endif -%}
