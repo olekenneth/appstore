@@ -72,6 +72,7 @@
       "selphy-photo-layout",
       "remini---ai-photo-enhancer",
       "polaroid-hiprint",
+      "edits-video-editor",
       "ai-art---ai-image-generator",
       "crazy-helium-funny-face-booth",
       "scrl-photo-collage-maker",
@@ -125,6 +126,7 @@
       "procreate-pocket",
       "icon-changer---widget-theme",
       "ibis-paint",
+      "onlyhue---selective-color",
       "vectorize-2"
     ]
   },
@@ -170,6 +172,7 @@
       "seconds-pro-interval-timer",
       "workoutdoors",
       "impulse-treningssenter",
+      "couch-to-5k---run-training",
       "membro",
       "vektklubb",
       "skispor",
@@ -181,6 +184,7 @@
       "fitnesspoint-app",
       "stress-free-with-aj",
       "klench-kegel-trainer",
+      "clock-yourself",
       "miles-running-pet",
       "tech-neck-posture-exercises"
     ]
@@ -247,10 +251,11 @@
       "hvit-maned",
       "lets-talk---for-couples",
       "strikkebasen",
+      "giftiq",
+      "auto-scroll-web",
       "bead-pattern-maker-pegtrace",
       "chess-clock-game-timer",
       "duofridge",
-      "giftiq",
       "hero-raiderdark-night",
       "home-e-smart-home"
     ]
@@ -279,6 +284,7 @@
       "eatninja-mattilbud-i-byen-din",
       "digital-soppkontroll",
       "morgenlevering",
+      "pickle-recipe--meal-planner",
       "love-manuela",
       "lett-norge",
       "matprat",
@@ -373,13 +379,13 @@
       "theory-lessons",
       "aumchord",
       "hohner-bc-mini-accordion",
+      "sions-sanger",
       "528-player",
       "accordview",
       "deck-man-cassette-player",
       "grabiti",
       "ivypod",
       "sheeran-looper",
-      "sions-sanger",
       "super-808-drums---drum-machine"
     ]
   },
@@ -446,7 +452,8 @@
       "fishing-knots-pro",
       "knot-iq-3d-knot-tying",
       "bimma-ewd---wiring-diagrams",
-      "bimmerrefs"
+      "bimmerrefs",
+      "daily-rule-of-st-benedict"
     ]
   },
   "produktivitet": {
@@ -476,11 +483,13 @@
       "timetree-shared-calendar",
       "ai-chat-ai-smith-by-chatgpt",
       "chatgpt-chat-gpt-ai-with-gpt-3",
+      "things-3",
       "pixa---year-in-pixels",
       "done-a-simple-habit-tracker",
       "focus-friend-by-hank-green",
       "deepseek---ai-assistant",
       "mobilefamilytree-11",
+      "wizard-for-wordfeud",
       "authenticator-app-",
       "scrivener",
       "bullet-journal-companion",
@@ -506,6 +515,7 @@
       "liiste",
       "nishiki-list",
       "remove-ads-from-google-search",
+      "tactly-ai-reply-keyboard",
       "tampermonkey",
       "wifi-controller-esp8266"
     ]
@@ -630,8 +640,8 @@
       "mine-gavekort",
       "min-shopping",
       "blivakker",
-      "apotek-1",
       "spenn--loyalty-currency",
+      "apotek-1",
       "dinekupp",
       "taobao",
       "joker-handleapp",
@@ -676,6 +686,7 @@
       "bluesky-social",
       "hipal",
       "odnoklassniki--",
+      "badoo-premium",
       "fonts--keyboard-",
       "voffii",
       "got-five-a-houseparty",
@@ -820,14 +831,14 @@
       "delta---game-emulator",
       "gse-smart-iptv-pro",
       "my-eurovision-scoreboard",
-      "elf-cam---santas-elf-tracker",
       "blinkdrama---hd-short-dramas",
+      "elf-cam---santas-elf-tracker",
       "untraced-find-the-suspect",
       "momento",
       "vw-genser",
       "hair-color-changer-fabby-look",
-      "iptv-smart-pro---4k-live-tv",
       "ticketco-wallet",
+      "iptv-smart-pro---4k-live-tv",
       "vgtv",
       "time-warp---live-video-filters",
       "eventim-norge",
@@ -845,6 +856,7 @@
       "nighty-night",
       "plezy-media-server-client",
       "smartrace-for-carrera-digital",
+      "big-ben",
       "scroll-wrapped",
       "layla",
       "vidi--media-center",
@@ -859,6 +871,7 @@
       "luminatv-iptv-player",
       "magic-fireplace",
       "merge-watermelon-for-watch",
+      "moon-sweepers",
       "one-million-coins",
       "potato-please",
       "reindeer-radar-santa-tracker",
@@ -988,6 +1001,7 @@
       "nothing-x",
       "brun-og-blid-solapp",
       "btfart",
+      "clean-up-phone-storage-cleanx",
       "vegvesen-trafikk",
       "-strm",
       "vapenkort",
@@ -1018,9 +1032,12 @@
       "min-trv",
       "forscan-lite---for-ford-mazda",
       "arendalsuka",
+      "gnist--electrical-calculator",
       "watt-charging-speed",
       "askerid",
+      "stavanger-tommekalender",
       "alarmbud",
+      "app-535439023",
       "auto-refresh-web-page-monitor",
       "bz-battery",
       "cairnos",
@@ -1029,6 +1046,7 @@
       "haptic-interval-timer",
       "https-guard-pro-bypass-sni",
       "jmaremotespro",
+      "js8-firefly",
       "linkback",
       "no-reel-for-instagram",
       "no-shorts-blocker-for-youtube",
@@ -1037,8 +1055,8 @@
       "rupteur-sensor",
       "scan-my-t3sla",
       "splitzip",
-      "stavanger-tommekalender",
       "thermometer-pro--no-ads",
+      "time-tommekalender",
       "total-refresh-for-safari",
       "transcend-theory",
       "vesc-tool",
@@ -1066,6 +1084,7 @@
       "my-moon-phase-pro---alerts",
       "yowindow-weather",
       "my-tide-times-pro---tide-chart",
+      "earthquake-network",
       "wdliveapp",
       "adhd-weather-assistant",
       "dresssmart"
@@ -1116,7 +1135,8 @@
       "my-pin-codes",
       "bambusa",
       "saga-energi",
-      "kvittering"
+      "kvittering",
+      "cart-ai-track-grocery-budget"
     ]
   }
 }
